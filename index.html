@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Currículo | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Cabeçalho Fixo com Menu -->
+    <header>
+        <nav>
+            <a href="#sobre" class="logo">My Portifólio.</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre" onclick="closeMenu()">Sobre mim</a></li>
+                <li><a href="#formacao" onclick="closeMenu()">Formação</a></li>
+                <li><a href="#portfolio" onclick="closeMenu()">Portfólio</a></li>
+                <li><a href="#contato" onclick="closeMenu()">Contato</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn-theme" id="themeToggle" aria-label="Mudar Tema">🌓</button>
+                <button class="btn-mobile" id="mobileToggle" aria-label="Menu Mobile">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Sobre Mim -->
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <h1>Olá, eu sou o Eduardo Borges ;)</h1>
+            <p>"Sou estudante de Engenharia de Software, atualmente no segundo período, e cada dia mais apaixonado por
+                criar interfaces limpas, intuitivas e minimalistas. Acredito que o design deve estar sempre a serviço da
+                funcionalidade. Meu objetivo é evoluir continuamente até me tornar Engenheiro de Software Sênior,
+                contribuindo com soluções eficientes e elegantes."</p>
+            <p><strong>Hobbies:</strong> No tempo livre gosto de estudar sobre Arquitetura de software 💻, me divertir
+                com Xadrez ♟️, Futebol ⚽, Games 🎮, Leitura 📚 e Ajudar pessoas 🤝.
+            </p>
+        </section>
+
+        <!-- 2. Formação -->
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Graduando em Engenharia de Software</h3>
+                    <p>Instituição Uninter | 2025 - Presente</p>
+                    <p>Foco em engenharia de software, estrutura de dados e desenvolvimento de aplicações web, mobile e
+                        corporativas.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Graduação em Análise e Desenvolvimento de Sistemas</h3>
+                    <p>Instituição XPTO | 2024 - Presente</p>
+                    <p>Foco em engenharia de software, estrutura de dados e desenvolvimento de aplicações web
+                        corporativas.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Curso: Desenvolvedor android</h3>
+                    <p>Plataforma Udemy | 2025</p>
+                    <p>Kotli, Java Avançado e metodologias mobile-first.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Curso: Programador fulstack</h3>
+                    <p>Plataforma Udemy | 2025</p>
+                    <p>HTML5 Semântico, CSS3 Avançado, php, banco de dados e frameworks.</p>
+                </div>
+            </div>
+
+            <h3>Idiomas</h3>
+            <p>Inglês (Avançado) - Compreensão técnica para leitura de documentação e comunicação de código.</p>
+            <p>Libras- (Língua brasileira de sinas) (Avançado) - Compreensão técnica para interpretação simutania.</p>
+        </section>
+
+        <!-- 3. Portfólio -->
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <p>Projetos desenvolvidos e contribuições durante minha jornada acadêmica e profissional.</p>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <h3>Visule plataforma de ensino e aprendizagem</h3>
+                    <p>Plataforma web para alfabetização visual.</p>
+                    <a href="https://www.visule.com.br/" target="_blank">Ver pagina &rarr;</a>
+                    <a href="https://github.com/EduBF81/Visule" target="_blank">Ver repositório &rarr;</a>
+                </div>
+                <div class="portfolio-card">
+                    <h3>Landing Page SaaS</h3>
+                    <p>Página promocional otimizada para alta conversão.</p>
+                    <a href="https://github.com/EduBF81?tab=repositories" target="_blank">Ver Repositório &rarr;</a>
+                </div>
+                <div class="portfolio-card">
+                    <h3>Estudo Vue js</h3>
+                    <p>Projeto utilizando o Vue.js.</p>
+                    <a href="https://github.com/EduBF81/manipulando-dados" target="_blank">Ver Repositório &rarr;</a>
+                </div>
+                <div class="portfolio-card">
+                    <h3>Colih App de Gestão</h3>
+                    <p>Interface web para controle e organização para visitas a pacientes hospitalizados em php,
+                        laravel, docker.</p>
+                    <a href="https://github.com/EduBF81/ColihPortalFrontEnd" target="_blank">Ver Repositório &rarr;</a>
+                </div>
+                <div class="portfolio-card">
+                    <h3>App de agendamento de palestras</h3>
+                    <p>Interface wbe MVP para agendamento e controle de palestras.</p>
+                    <a href="https://github.com/EduBF81/agenda-discursos" target="_blank">Ver Repositório &rarr;</a>
+                </div>
+                <div class="portfolio-card">
+                    <h3>App para monitoramento via whatssap</h3>
+                    <p>aplicativo que verifica as conversas e faz um resumo do que é importante.</p>
+                    <a href="https://github.com/EduBF81/evorouter-monitor" target="_blank">Ver Repositório &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Vamos construir algo incrível juntos? Me envie uma mensagem.</p>
+
+            <!-- Adicionado 'novalidate' para forçar a validação via JavaScript como pede a atividade -->
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome">
+                    <span class="error-msg" id="erroNome">Por favor, insira seu nome.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com">
+                    <span class="error-msg" id="erroEmail">Insira um e-mail válido.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?"></textarea>
+                    <span class="error-msg" id="erroMensagem">A mensagem não pode estar vazia.</span>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </section>
+
+    </main>
+    <footer class="footer footer-split">
+        <div class="footer-brand">
+            <a href="#" class="footer-logo">Sobre min</a>
+            <p class="footer-text">Criando experiências digitais desde 2010.</p>
+        </div>
+        <ul class="footer-nav">
+            <li><a href="#" class="footer-link">Privacidade</a></li>
+            <li><a href="#" class="footer-link">Termos</a></li>
+            <li><a href="#" class="footer-link">Cookies</a></li>
+        </ul>
+        <p class="footer-text">&copy; 2026 Todos os direitos reservados | Eduardo Borges Ferreira.</p>
+    </footer>
+
+    <!-- Modal de Sucesso -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content">
+            <h3>Mensagem enviada com sucesso!</h3>
+            <p>Obrigado pelo contato. Retornarei em breve.</p>
+            <br>
+            <button class="btn-submit" onclick="closeModal()">Fechar</button>
+        </div>
+    </div>
+
+    </script>
+    <script src="js/scrip.js"></script>
+</body>
+
+</html>
